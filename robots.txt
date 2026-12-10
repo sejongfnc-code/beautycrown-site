@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# 초안: 공개 전 Allow: / 로 바꾸고 Sitemap 줄을 켜세요
+# Sitemap: https://sejongfnc-code.github.io/beautycrown-site/sitemap.xml
