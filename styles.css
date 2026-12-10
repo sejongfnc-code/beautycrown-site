@@ -475,3 +475,14 @@ body{padding-bottom:68px}
 .mapin b{font-size:17px;color:var(--ivory)}
 .mapin span{font-size:13px;color:var(--mute)}
 .mapin .btns{justify-content:center;margin-top:10px}
+
+/* 사진 갤러리 · 인스타그램 카드 */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:20px}
+.gal figure,.pg-photos figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(201,164,92,.28);background:#0d1526}
+.gal img,.pg-photos img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
+.pg-photos figure{border-radius:12px}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,1fr);gap:12px}}
+.igcard{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;margin:22px 0 16px;padding:16px;border-radius:20px;border:1px solid rgba(201,164,92,.35);background:linear-gradient(135deg,rgba(201,164,92,.08),rgba(255,255,255,.02))}
+.igpic{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid transparent;background:linear-gradient(#091020,#091020) padding-box,linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7) border-box}
+.igtxt b{display:block;font-size:16px;color:var(--ivory)}
+.igtxt span{display:block;font-size:13.5px;color:var(--gold2);margin:2px 0 10px}
